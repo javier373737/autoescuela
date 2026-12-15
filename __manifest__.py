@@ -2,19 +2,19 @@
 {
     'name': "autoescuela",
 
-    'summary': "Short (1 phrase/line) summary of the module's purpose",
+    'summary': "Gestion de la autoescuela de clases",
 
     'description': """
-Long description of module's purpose
+Esto es un modulo de pruebas que trata acerca de como construir un modulo en Odoo17
     """,
 
-    'author': "My Company",
-    'website': "https://www.yourcompany.com",
+    'author': "Javier",
+    'website': "https://site.educa.madrid.org/ies.alonsodeavellan.alcala/",
 
     # Categories can be used to filter modules in modules listing
     # Check https://github.com/odoo/odoo/blob/15.0/odoo/addons/base/data/ir_module_category_data.xml
     # for the full list
-    'category': 'Uncategorized',
+    'category': 'Coches',
     'version': '0.1',
 
     # any module necessary for this one to work correctly
@@ -30,5 +30,6 @@ Long description of module's purpose
     'demo': [
         'demo/demo.xml',
     ],
+    'application': True,
 }
 #Comentario de prueba
